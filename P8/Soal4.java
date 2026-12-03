@@ -5,19 +5,16 @@ import java.util.Scanner;
 class Kasir {
     private double hargaBarang;
     private int jumlahBarang;
-    private double diskon; // dalam persen
+    private double diskon; 
 
-    // Hanya harga barang yang diketahui
     Kasir(double hargaBarang) {
         this(hargaBarang, 1, 0);
     }
 
-    // Harga barang dan jumlah barang yang diketahui
     Kasir(double hargaBarang, int jumlahBarang) {
         this(hargaBarang, jumlahBarang, 0);
     }
 
-    // Data lengkap: harga, jumlah, dan diskon
     Kasir(double hargaBarang, int jumlahBarang, double diskon) {
         this.hargaBarang = hargaBarang;
         this.jumlahBarang = jumlahBarang;
