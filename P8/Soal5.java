@@ -13,7 +13,6 @@ class PersegiPanjang {
         return panjang * lebar;
     }
 
-    // Objek PersegiPanjang (bidang putih) dikirim sebagai parameter
     int hitungLuasHitam(PersegiPanjang bidangPutih) {
         return this.hitungLuas() - bidangPutih.hitungLuas();
     }
@@ -21,8 +20,8 @@ class PersegiPanjang {
 
 public class Soal5 {
     public static void main(String[] args) {
-        PersegiPanjang luar = new PersegiPanjang(10, 5);  // bidang besar 10 x 5
-        PersegiPanjang dalam = new PersegiPanjang(8, 4);  // bidang putih 8 x 4
+        PersegiPanjang luar = new PersegiPanjang(10, 5);  
+        PersegiPanjang dalam = new PersegiPanjang(8, 4); 
 
         System.out.println("Luas bidang luar  : " + luar.hitungLuas());
         System.out.println("Luas bidang putih : " + dalam.hitungLuas());
