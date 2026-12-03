@@ -2,7 +2,6 @@ package p8;
 
 import java.util.Scanner;
 
-// Objek ini yang dijadikan nilai kembali oleh method hitungRataRata()
 class HasilRataRata {
     private int banyakData;
     private int total;
@@ -24,12 +23,10 @@ class HasilRataRata {
 class DataNilai {
     private int[] nilai;
 
-    // Sejumlah nilai dikirim lewat constructor
     DataNilai(int... nilai) {
         this.nilai = nilai;
     }
 
-    // Nilai kembalinya berupa objek
     HasilRataRata hitungRataRata() {
         int total = 0;
         for (int n : nilai) {
